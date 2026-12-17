@@ -1,0 +1,15 @@
+Folds,Model,Spoofing recall @ 5% FP,Data Alteration recall @ 5% FP
+random,NB continuous (all features),0.016,1.0
+random,NB top-10,0.055,0.998
+random,NB top-10 + biometrics,0.094,0.998
+random,GBT top-10 (same inputs as the networks),0.133,1.0
+random,GBT top-10 + biometrics,0.376,1.0
+random,GBT all features (continuous),0.67,0.999
+random,GBT all features without biometrics (continuous),0.253,0.999
+block,NB continuous (all features),0.016,1.0
+block,NB top-10,0.06,0.998
+block,NB top-10 + biometrics,0.091,0.998
+block,GBT top-10 (same inputs as the networks),0.117,1.0
+block,GBT top-10 + biometrics,0.077,1.0
+block,GBT all features (continuous),0.19,0.999
+block,GBT all features without biometrics (continuous),0.249,1.0

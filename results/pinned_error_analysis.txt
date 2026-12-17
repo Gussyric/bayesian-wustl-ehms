@@ -1,0 +1,20 @@
+Attack categories: {'normal': 14272, 'Spoofing': 1124, 'Data Alteration': 922}
+fold 1/5 ...
+fold 2/5 ...
+fold 3/5 ...
+fold 4/5 ...
+fold 5/5 ...
+
+                           Model  Threshold  Precision  Recall (all)  Recall: Spoofing  Recall: Data Alteration  False alarms   AUC
+             NB: network top-10        0.5      0.320         0.573             0.223                      1.0          2494 0.808
+             NB: network top-10        0.1      0.260         0.670             0.399                      1.0          3903 0.808
+NB: network top-10 + biometrics        0.5      0.319         0.592             0.258                      1.0          2593 0.810
+NB: network top-10 + biometrics        0.1      0.261         0.681             0.420                      1.0          3954 0.810
+             BN: network top-10        0.5      0.988         0.452             0.002                      1.0            11 0.837
+             BN: network top-10        0.1      0.226         0.888             0.795                      1.0          6233 0.837
+BN: network top-10 + biometrics        0.5      0.988         0.452             0.002                      1.0            11 0.851
+BN: network top-10 + biometrics        0.1      0.248         0.843             0.714                      1.0          5215 0.851
+
+BN: network top-10: parents of Label in each fold: [[], [], [], [], ['Flgs', 'DstJitter']]
+
+BN: network top-10 + biometrics: parents of Label in each fold: [[], ['SpO2', 'Pulse_Rate', 'SYS'], ['SpO2', 'Pulse_Rate', 'ST'], ['SpO2', 'Pulse_Rate', 'ST'], ['Flgs', 'DstJitter']]

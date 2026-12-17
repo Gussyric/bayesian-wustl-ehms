@@ -1,0 +1,29 @@
+Setting,Folds,Model,AUC fold 1,AUC fold 2,AUC fold 3,AUC fold 4,AUC fold 5
+spoofing,random,NB continuous (all features),0.654,0.664,0.658,0.685,0.669
+spoofing,random,NB top-10,0.69,0.709,0.697,0.715,0.705
+spoofing,random,NB top-10 + biometrics,0.693,0.714,0.705,0.723,0.713
+spoofing,random,GBT top-10 (same inputs as the networks),0.751,0.736,0.743,0.746,0.735
+spoofing,random,GBT top-10 + biometrics,0.846,0.841,0.837,0.827,0.842
+spoofing,random,GBT all features (continuous),0.935,0.911,0.927,0.93,0.928
+spoofing,random,GBT all features without biometrics (continuous),0.766,0.74,0.746,0.752,0.746
+spoofing,block,NB continuous (all features),0.594,0.611,0.677,0.656,0.667
+spoofing,block,NB top-10,0.656,0.724,0.707,0.7,0.67
+spoofing,block,NB top-10 + biometrics,0.632,0.7,0.703,0.708,0.666
+spoofing,block,GBT top-10 (same inputs as the networks),0.695,0.747,0.674,0.729,0.704
+spoofing,block,GBT top-10 + biometrics,0.553,0.623,0.558,0.723,0.657
+spoofing,block,GBT all features (continuous),0.698,0.61,0.645,0.745,0.733
+spoofing,block,GBT all features without biometrics (continuous),0.709,0.746,0.753,0.755,0.743
+full,random,NB continuous (all features),0.715,0.746,0.737,0.727,0.719
+full,random,NB top-10,0.797,0.824,0.815,0.811,0.798
+full,random,NB top-10 + biometrics,0.8,0.824,0.816,0.811,0.801
+full,random,GBT top-10 (same inputs as the networks),0.837,0.869,0.858,0.867,0.841
+full,random,GBT top-10 + biometrics,0.902,0.913,0.911,0.928,0.905
+full,random,GBT all features (continuous),0.959,0.968,0.966,0.97,0.955
+full,random,GBT all features without biometrics (continuous),0.865,0.887,0.886,0.891,0.863
+full,block,NB continuous (all features),0.694,0.786,0.721,0.744,0.685
+full,block,NB top-10,0.767,0.83,0.822,0.838,0.78
+full,block,NB top-10 + biometrics,0.765,0.833,0.824,0.838,0.782
+full,block,GBT top-10 (same inputs as the networks),0.775,0.868,0.871,0.875,0.844
+full,block,GBT top-10 + biometrics,0.72,0.818,0.795,0.867,0.808
+full,block,GBT all features (continuous),0.792,0.828,0.848,0.898,0.858
+full,block,GBT all features without biometrics (continuous),0.814,0.886,0.893,0.899,0.868

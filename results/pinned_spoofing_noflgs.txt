@@ -1,0 +1,36 @@
+Rows: 15396  (Spoofing = 1124, 7.3%);  features: 27  (Flgs removed)
+fold 1/5 ...
+fold 2/5 ...
+fold 3/5 ...
+fold 4/5 ...
+fold 5/5 ...
+
+Spoofing vs normal, no Flgs (no-skill avg precision = attack rate = 0.073):
+                                 Model Precision (0.5)  Recall (0.5)      F1 (0.5)           AUC Avg precision
+        NB (continuous, all features)   0.077 ± 0.000 0.978 ± 0.008 0.142 ± 0.001 0.666 ± 0.011 0.127 ± 0.007
+             NB (discretized, top-10)   0.138 ± 0.005 0.585 ± 0.041 0.223 ± 0.004 0.703 ± 0.009 0.141 ± 0.005
+NB (discretized, top-10 + biometrics)   0.140 ± 0.005 0.555 ± 0.031 0.224 ± 0.008 0.710 ± 0.010 0.157 ± 0.010
+                          BN (top-10)   0.000 ± 0.000 0.000 ± 0.000 0.000 ± 0.000 0.702 ± 0.017 0.121 ± 0.010
+             BN (top-10 + biometrics)   0.000 ± 0.000 0.000 ± 0.000 0.000 ± 0.000 0.702 ± 0.017 0.121 ± 0.010
+
+Recall when false alarms are capped (pooled out-of-fold):
+                                 Model  Recall @ 1% false alarms  Recall @ 5% false alarms  Recall @ 10% false alarms
+        NB (continuous, all features)                     0.028                     0.109                      0.193
+             NB (discretized, top-10)                     0.024                     0.138                      0.249
+NB (discretized, top-10 + biometrics)                     0.041                     0.149                      0.253
+                          BN (top-10)                     0.000                     0.067                      0.141
+             BN (top-10 + biometrics)                     0.000                     0.067                      0.141
+
+BN (top-10): features directly linked to Label in each fold:
+  fold 1: ['DIntPkt']
+  fold 2: ['DIntPkt']
+  fold 3: ['DIntPkt', 'Pulse_Rate']
+  fold 4: ['DIntPkt']
+  fold 5: ['DIntPkt']
+
+BN (top-10 + biometrics): features directly linked to Label in each fold:
+  fold 1: ['DIntPkt']
+  fold 2: ['DIntPkt']
+  fold 3: ['DIntPkt', 'Pulse_Rate']
+  fold 4: ['DIntPkt']
+  fold 5: ['DIntPkt']

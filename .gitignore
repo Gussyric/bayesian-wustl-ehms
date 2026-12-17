@@ -1,0 +1,13 @@
+# dataset: download from the authors, see README
+wustl-ehms-2020_with_attacks_categories.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/

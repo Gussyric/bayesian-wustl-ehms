@@ -1,0 +1,6 @@
+Model,Recall @ 1% false alarms,Recall @ 5% false alarms,Recall @ 10% false alarms
+"NB (continuous, all features)",0.028,0.109,0.193
+"NB (discretized, top-10)",0.024,0.138,0.249
+"NB (discretized, top-10 + biometrics)",0.041,0.149,0.253
+BN (top-10),0.0,0.067,0.141
+BN (top-10 + biometrics),0.0,0.067,0.141

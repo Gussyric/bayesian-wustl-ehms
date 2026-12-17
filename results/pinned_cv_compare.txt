@@ -1,0 +1,40 @@
+fold 1/5 ...
+fold 2/5 ...
+fold 3/5 ...
+fold 4/5 ...
+fold 5/5 ...
+
+5-fold cross-validation (threshold 0.5):
+                    Model     Precision        Recall            F1           AUC
+NB (continuous, 36 feat) 0.557 ± 0.050 0.460 ± 0.012 0.503 ± 0.026 0.729 ± 0.011
+NB (discretized, top-10) 0.320 ± 0.005 0.573 ± 0.014 0.411 ± 0.007 0.809 ± 0.010
+Bayesian network (pgmpy) 0.988 ± 0.007 0.452 ± 0.013 0.620 ± 0.012 0.840 ± 0.012
+
+Threshold sweep (pooled out-of-fold predictions):
+                   Model  Threshold  Precision  Recall  Flagged
+NB (continuous, 36 feat)       0.05      0.461   0.463     2057
+NB (continuous, 36 feat)       0.10      0.476   0.463     1988
+NB (continuous, 36 feat)       0.20      0.496   0.463     1909
+NB (continuous, 36 feat)       0.30      0.516   0.461     1828
+NB (continuous, 36 feat)       0.40      0.531   0.461     1777
+NB (continuous, 36 feat)       0.50      0.553   0.460     1702
+NB (continuous, 36 feat)       0.60      0.575   0.459     1635
+NB (continuous, 36 feat)       0.70      0.601   0.459     1565
+NB (discretized, top-10)       0.05      0.252   0.695     5633
+NB (discretized, top-10)       0.10      0.260   0.670     5273
+NB (discretized, top-10)       0.20      0.271   0.667     5028
+NB (discretized, top-10)       0.30      0.292   0.647     4538
+NB (discretized, top-10)       0.40      0.313   0.584     3820
+NB (discretized, top-10)       0.50      0.320   0.573     3667
+NB (discretized, top-10)       0.60      0.322   0.572     3641
+NB (discretized, top-10)       0.70      0.323   0.572     3621
+Bayesian network (pgmpy)       0.05      0.223   0.893     8207
+Bayesian network (pgmpy)       0.10      0.226   0.888     8049
+Bayesian network (pgmpy)       0.20      0.988   0.452      935
+Bayesian network (pgmpy)       0.30      0.988   0.452      935
+Bayesian network (pgmpy)       0.40      0.988   0.452      935
+Bayesian network (pgmpy)       0.50      0.988   0.452      935
+Bayesian network (pgmpy)       0.60      0.989   0.452      934
+Bayesian network (pgmpy)       0.70      0.989   0.452      934
+
+Saved: cv_results.csv, threshold_sweep.csv, pr_curves.png

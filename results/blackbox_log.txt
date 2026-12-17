@@ -1,0 +1,132 @@
+Loaded wustl-ehms-2020_with_attacks_categories.csv: 16318 rows, 45 columns
+
+=== spoofing / random folds: rows 15396, attack rate 0.073, features 27 (discretized view) / 27 (continuous view) ===
+  fold 1/5 (test attack rate 0.073) ...
+  fold 2/5 (test attack rate 0.073) ...
+  fold 3/5 (test attack rate 0.073) ...
+  fold 4/5 (test attack rate 0.073) ...
+  fold 5/5 (test attack rate 0.073) ...
+
+=== spoofing / block folds: rows 15396, attack rate 0.073, features 27 (discretized view) / 27 (continuous view) ===
+  fold 1/5 (test attack rate 0.088) ...
+  fold 2/5 (test attack rate 0.079) ...
+  fold 3/5 (test attack rate 0.070) ...
+  fold 4/5 (test attack rate 0.053) ...
+  fold 5/5 (test attack rate 0.075) ...
+
+=== full / random folds: rows 16318, attack rate 0.125, features 30 (discretized view) / 36 (continuous view) ===
+  fold 1/5 (test attack rate 0.125) ...
+  fold 2/5 (test attack rate 0.125) ...
+  fold 3/5 (test attack rate 0.126) ...
+  fold 4/5 (test attack rate 0.125) ...
+  fold 5/5 (test attack rate 0.125) ...
+
+=== full / block folds: rows 16318, attack rate 0.125, features 30 (discretized view) / 36 (continuous view) ===
+  fold 1/5 (test attack rate 0.126) ...
+  fold 2/5 (test attack rate 0.139) ...
+  fold 3/5 (test attack rate 0.132) ...
+  fold 4/5 (test attack rate 0.106) ...
+  fold 5/5 (test attack rate 0.124) ...
+
+##### SPOOFING #####
+ Folds                                            Model           AUC Avg precision  Recall @ 1% FP  Recall @ 5% FP  Recall @ 10% FP
+random                     NB continuous (all features) 0.666 ± 0.011 0.127 ± 0.007           0.028           0.109            0.193
+random                                        NB top-10 0.703 ± 0.009 0.141 ± 0.005           0.024           0.138            0.249
+random                           NB top-10 + biometrics 0.710 ± 0.010 0.157 ± 0.010           0.041           0.149            0.253
+random         GBT top-10 (same inputs as the networks) 0.742 ± 0.006 0.157 ± 0.004           0.031           0.146            0.278
+random                          GBT top-10 + biometrics 0.839 ± 0.006 0.350 ± 0.018           0.158           0.396            0.487
+random                    GBT all features (continuous) 0.926 ± 0.008 0.646 ± 0.018           0.427           0.631            0.742
+random GBT all features without biometrics (continuous) 0.750 ± 0.009 0.176 ± 0.004           0.054           0.180            0.294
+ block                     NB continuous (all features) 0.641 ± 0.032 0.111 ± 0.018           0.018           0.097            0.165
+ block                                        NB top-10 0.692 ± 0.025 0.134 ± 0.027           0.000           0.119            0.192
+ block                           NB top-10 + biometrics 0.682 ± 0.029 0.127 ± 0.018           0.019           0.096            0.189
+ block         GBT top-10 (same inputs as the networks) 0.709 ± 0.026 0.142 ± 0.026           0.030           0.119            0.239
+ block                          GBT top-10 + biometrics 0.623 ± 0.064 0.107 ± 0.016           0.006           0.049            0.131
+ block                    GBT all features (continuous) 0.686 ± 0.051 0.130 ± 0.020           0.019           0.079            0.186
+ block GBT all features without biometrics (continuous) 0.741 ± 0.016 0.157 ± 0.022           0.031           0.145            0.244
+
+AUC per fold:
+ Folds                                            Model  AUC fold 1  AUC fold 2  AUC fold 3  AUC fold 4  AUC fold 5
+random                     NB continuous (all features)       0.654       0.664       0.658       0.685       0.669
+random                                        NB top-10       0.690       0.709       0.697       0.715       0.705
+random                           NB top-10 + biometrics       0.693       0.714       0.705       0.723       0.713
+random         GBT top-10 (same inputs as the networks)       0.751       0.736       0.743       0.746       0.735
+random                          GBT top-10 + biometrics       0.846       0.841       0.837       0.827       0.842
+random                    GBT all features (continuous)       0.935       0.911       0.927       0.930       0.928
+random GBT all features without biometrics (continuous)       0.766       0.740       0.746       0.752       0.746
+ block                     NB continuous (all features)       0.594       0.611       0.677       0.656       0.667
+ block                                        NB top-10       0.656       0.724       0.707       0.700       0.670
+ block                           NB top-10 + biometrics       0.632       0.700       0.703       0.708       0.666
+ block         GBT top-10 (same inputs as the networks)       0.695       0.747       0.674       0.729       0.704
+ block                          GBT top-10 + biometrics       0.553       0.623       0.558       0.723       0.657
+ block                    GBT all features (continuous)       0.698       0.610       0.645       0.745       0.733
+ block GBT all features without biometrics (continuous)       0.709       0.746       0.753       0.755       0.743
+
+##### FULL #####
+ Folds                                            Model           AUC Avg precision  Recall @ 1% FP  Recall @ 5% FP  Recall @ 10% FP
+random                     NB continuous (all features) 0.729 ± 0.011 0.504 ± 0.014           0.454           0.459            0.470
+random                                        NB top-10 0.809 ± 0.010 0.591 ± 0.012           0.450           0.480            0.535
+random                           NB top-10 + biometrics 0.810 ± 0.009 0.615 ± 0.009           0.464           0.501            0.536
+random         GBT top-10 (same inputs as the networks) 0.855 ± 0.013 0.643 ± 0.020           0.467           0.523            0.588
+random                          GBT top-10 + biometrics 0.912 ± 0.009 0.756 ± 0.017           0.537           0.657            0.729
+random                    GBT all features (continuous) 0.963 ± 0.006 0.881 ± 0.014           0.718           0.818            0.878
+random GBT all features without biometrics (continuous) 0.878 ± 0.012 0.714 ± 0.017           0.541           0.589            0.652
+ block                     NB continuous (all features) 0.726 ± 0.037 0.489 ± 0.063           0.453           0.459            0.469
+ block                                        NB top-10 0.807 ± 0.028 0.590 ± 0.071           0.450           0.483            0.534
+ block                           NB top-10 + biometrics 0.808 ± 0.029 0.608 ± 0.070           0.460           0.500            0.537
+ block         GBT top-10 (same inputs as the networks) 0.847 ± 0.037 0.632 ± 0.077           0.460           0.515            0.568
+ block                          GBT top-10 + biometrics 0.802 ± 0.048 0.611 ± 0.079           0.457           0.493            0.536
+ block                    GBT all features (continuous) 0.845 ± 0.035 0.684 ± 0.063           0.526           0.555            0.614
+ block GBT all features without biometrics (continuous) 0.872 ± 0.031 0.705 ± 0.059           0.535           0.587            0.638
+
+AUC per fold:
+ Folds                                            Model  AUC fold 1  AUC fold 2  AUC fold 3  AUC fold 4  AUC fold 5
+random                     NB continuous (all features)       0.715       0.746       0.737       0.727       0.719
+random                                        NB top-10       0.797       0.824       0.815       0.811       0.798
+random                           NB top-10 + biometrics       0.800       0.824       0.816       0.811       0.801
+random         GBT top-10 (same inputs as the networks)       0.837       0.869       0.858       0.867       0.841
+random                          GBT top-10 + biometrics       0.902       0.913       0.911       0.928       0.905
+random                    GBT all features (continuous)       0.959       0.968       0.966       0.970       0.955
+random GBT all features without biometrics (continuous)       0.865       0.887       0.886       0.891       0.863
+ block                     NB continuous (all features)       0.694       0.786       0.721       0.744       0.685
+ block                                        NB top-10       0.767       0.830       0.822       0.838       0.780
+ block                           NB top-10 + biometrics       0.765       0.833       0.824       0.838       0.782
+ block         GBT top-10 (same inputs as the networks)       0.775       0.868       0.871       0.875       0.844
+ block                          GBT top-10 + biometrics       0.720       0.818       0.795       0.867       0.808
+ block                    GBT all features (continuous)       0.792       0.828       0.848       0.898       0.858
+ block GBT all features without biometrics (continuous)       0.814       0.886       0.893       0.899       0.868
+
+##### FULL DATASET: recall by attack type at 5% false alarms #####
+ Folds                                            Model  Spoofing recall @ 5% FP  Data Alteration recall @ 5% FP
+random                     NB continuous (all features)                    0.016                           1.000
+random                                        NB top-10                    0.055                           0.998
+random                           NB top-10 + biometrics                    0.094                           0.998
+random         GBT top-10 (same inputs as the networks)                    0.133                           1.000
+random                          GBT top-10 + biometrics                    0.376                           1.000
+random                    GBT all features (continuous)                    0.670                           0.999
+random GBT all features without biometrics (continuous)                    0.253                           0.999
+ block                     NB continuous (all features)                    0.016                           1.000
+ block                                        NB top-10                    0.060                           0.998
+ block                           NB top-10 + biometrics                    0.091                           0.998
+ block         GBT top-10 (same inputs as the networks)                    0.117                           1.000
+ block                          GBT top-10 + biometrics                    0.077                           1.000
+ block                    GBT all features (continuous)                    0.190                           0.999
+ block GBT all features without biometrics (continuous)                    0.249                           1.000
+
+================ SELF-CHECK: the three NB models vs your pinned block_cv.py results ================
+  spoofing  random NB continuous (all features)   expected 0.666  got 0.666  PASS
+  spoofing  random NB top-10                      expected 0.703  got 0.703  PASS
+  spoofing  random NB top-10 + biometrics         expected 0.710  got 0.710  PASS
+  spoofing  block  NB continuous (all features)   expected 0.641  got 0.641  PASS
+  spoofing  block  NB top-10                      expected 0.692  got 0.692  PASS
+  spoofing  block  NB top-10 + biometrics         expected 0.682  got 0.682  PASS
+  full      random NB continuous (all features)   expected 0.729  got 0.729  PASS
+  full      random NB top-10                      expected 0.809  got 0.809  PASS
+  full      random NB top-10 + biometrics         expected 0.810  got 0.810  PASS
+  full      block  NB continuous (all features)   expected 0.726  got 0.726  PASS
+  full      block  NB top-10                      expected 0.807  got 0.807  PASS
+  full      block  NB top-10 + biometrics         expected 0.808  got 0.808  PASS
+
+Self-check: ALL 12 PASS - inputs identical to block_cv.py; the GBT numbers are a fair comparison.
+
+Saved: blackbox_cv_results.csv, blackbox_cv_folds.csv, blackbox_cv_by_type.csv

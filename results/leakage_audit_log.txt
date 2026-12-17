@@ -1,0 +1,11 @@
+rows 16318, attack rate 0.125
+SrcMac alone                 random  folds: AUC 1.000 ± 0.000
+SrcMac alone                 block   folds: AUC 1.000 ± 0.000
+Packet_num alone (kNN, k=5)  random  folds: AUC 0.998 ± 0.002
+Packet_num alone (kNN, k=5)  block   folds: AUC 0.500 ± 0.000
+Packet_num alone (forest)    random  folds: AUC 0.999 ± 0.002
+Packet_num alone (forest)    block   folds: AUC 0.500 ± 0.000
+Forest, cleaned columns      random  folds: AUC 0.904 ± 0.009
+Forest, cleaned columns      block   folds: AUC 0.853 ± 0.037
+Forest, cleaned + Packet_num random  folds: AUC 0.933 ± 0.009
+Forest, cleaned + Packet_num block   folds: AUC 0.848 ± 0.043

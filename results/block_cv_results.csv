@@ -1,0 +1,29 @@
+Setting,Folds,Model,AUC,Avg precision,Recall @ 1% FP,Recall @ 5% FP,Recall @ 10% FP
+spoofing,random,NB continuous (all features),0.666 ± 0.011,0.127 ± 0.007,0.028,0.109,0.193
+spoofing,random,NB top-10,0.703 ± 0.009,0.141 ± 0.005,0.024,0.138,0.249
+spoofing,random,NB top-10 + biometrics,0.710 ± 0.010,0.157 ± 0.010,0.041,0.149,0.253
+spoofing,random,BIC network top-10,0.702 ± 0.017,0.121 ± 0.010,0.0,0.067,0.141
+spoofing,random,BIC network top-10 + biometrics,0.702 ± 0.017,0.121 ± 0.010,0.0,0.067,0.141
+spoofing,random,TAN top-10,0.736 ± 0.010,0.153 ± 0.009,0.028,0.137,0.244
+spoofing,random,TAN top-10 + biometrics,0.747 ± 0.013,0.185 ± 0.017,0.054,0.205,0.322
+spoofing,block,NB continuous (all features),0.641 ± 0.032,0.111 ± 0.018,0.018,0.097,0.165
+spoofing,block,NB top-10,0.692 ± 0.025,0.134 ± 0.027,0.0,0.119,0.192
+spoofing,block,NB top-10 + biometrics,0.682 ± 0.029,0.127 ± 0.018,0.019,0.096,0.189
+spoofing,block,BIC network top-10,0.677 ± 0.032,0.114 ± 0.014,0.008,0.008,0.09
+spoofing,block,BIC network top-10 + biometrics,0.678 ± 0.039,0.114 ± 0.011,0.008,0.081,0.14
+spoofing,block,TAN top-10,0.712 ± 0.022,0.137 ± 0.023,0.014,0.121,0.222
+spoofing,block,TAN top-10 + biometrics,0.659 ± 0.070,0.121 ± 0.012,0.012,0.079,0.174
+full,random,NB continuous (all features),0.729 ± 0.011,0.504 ± 0.014,0.454,0.459,0.47
+full,random,NB top-10,0.809 ± 0.010,0.591 ± 0.012,0.45,0.48,0.535
+full,random,NB top-10 + biometrics,0.810 ± 0.009,0.615 ± 0.009,0.464,0.501,0.536
+full,random,BIC network top-10,0.840 ± 0.012,0.591 ± 0.020,0.452,0.471,0.545
+full,random,BIC network top-10 + biometrics,0.850 ± 0.018,0.636 ± 0.041,0.464,0.529,0.595
+full,random,TAN top-10,0.844 ± 0.011,0.632 ± 0.014,0.458,0.512,0.573
+full,random,TAN top-10 + biometrics,0.852 ± 0.009,0.660 ± 0.015,0.471,0.539,0.595
+full,block,NB continuous (all features),0.726 ± 0.037,0.489 ± 0.063,0.453,0.459,0.469
+full,block,NB top-10,0.807 ± 0.028,0.590 ± 0.071,0.45,0.483,0.534
+full,block,NB top-10 + biometrics,0.808 ± 0.029,0.608 ± 0.070,0.46,0.5,0.537
+full,block,BIC network top-10,0.826 ± 0.049,0.582 ± 0.094,0.452,0.498,0.531
+full,block,BIC network top-10 + biometrics,0.832 ± 0.042,0.597 ± 0.084,0.452,0.502,0.525
+full,block,TAN top-10,0.840 ± 0.035,0.625 ± 0.073,0.458,0.507,0.561
+full,block,TAN top-10 + biometrics,0.824 ± 0.036,0.623 ± 0.069,0.463,0.509,0.564

@@ -1,0 +1,25 @@
+Model,Threshold,Precision,Recall,Flagged
+"NB (continuous, 36 feat)",0.05,0.461,0.463,2057
+"NB (continuous, 36 feat)",0.1,0.476,0.463,1988
+"NB (continuous, 36 feat)",0.2,0.496,0.463,1909
+"NB (continuous, 36 feat)",0.3,0.516,0.461,1828
+"NB (continuous, 36 feat)",0.4,0.531,0.461,1777
+"NB (continuous, 36 feat)",0.5,0.553,0.46,1702
+"NB (continuous, 36 feat)",0.6,0.575,0.459,1635
+"NB (continuous, 36 feat)",0.7,0.601,0.459,1565
+"NB (discretized, top-10)",0.05,0.252,0.695,5633
+"NB (discretized, top-10)",0.1,0.26,0.67,5273
+"NB (discretized, top-10)",0.2,0.271,0.667,5028
+"NB (discretized, top-10)",0.3,0.292,0.647,4538
+"NB (discretized, top-10)",0.4,0.313,0.584,3820
+"NB (discretized, top-10)",0.5,0.32,0.573,3667
+"NB (discretized, top-10)",0.6,0.322,0.572,3641
+"NB (discretized, top-10)",0.7,0.323,0.572,3621
+Bayesian network (pgmpy),0.05,0.223,0.893,8207
+Bayesian network (pgmpy),0.1,0.226,0.888,8049
+Bayesian network (pgmpy),0.2,0.988,0.452,935
+Bayesian network (pgmpy),0.3,0.988,0.452,935
+Bayesian network (pgmpy),0.4,0.988,0.452,935
+Bayesian network (pgmpy),0.5,0.988,0.452,935
+Bayesian network (pgmpy),0.6,0.989,0.452,934
+Bayesian network (pgmpy),0.7,0.989,0.452,934
